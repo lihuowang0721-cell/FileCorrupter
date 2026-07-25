@@ -1,0 +1,23 @@
+# Build artifacts
+*.obj
+*.pdb
+*.exe.config
+*.vshost.*
+bin/
+obj/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*~
